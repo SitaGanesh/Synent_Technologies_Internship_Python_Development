@@ -1,1 +1,0 @@
-# Synent_Technologies_Internship_Python_Development
