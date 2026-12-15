@@ -1,0 +1,57 @@
+
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+.auth-card {
+    max-width: 450px;
+    margin: 60px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+.auth-card h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+.task-card {
+    transition: transform 0.2s ease;
+}
+
+.task-card:hover {
+    transform: translateY(-2px);
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.form-control {
+    padding: 10px;
+}
+
+.btn {
+    border-radius: 7px;
+}
+
+@media (max-width: 576px) {
+    .auth-card {
+        margin: 25px auto;
+        padding: 20px;
+    }
+
+    .task-card .d-flex {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
