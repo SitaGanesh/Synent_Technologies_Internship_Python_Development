@@ -2,7 +2,7 @@
 import json
 import os
 
-FILE_NAME = "students.json"
+FILE_NAME = "Task7_SMS/students.json"
 
 
 # Load student records from JSON file
